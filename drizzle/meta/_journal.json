@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1775124608111,
+      "tag": "0000_plain_masked_marvel",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1775124793263,
+      "tag": "0001_watery_mariko_yashida",
+      "breakpoints": true
+    }
+  ]
+}
